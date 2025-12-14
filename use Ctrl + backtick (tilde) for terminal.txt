@@ -1,0 +1,3 @@
+fn + f11 = fullscreen
+ctrl + H = find and replace text
+ctrl + P = search files
